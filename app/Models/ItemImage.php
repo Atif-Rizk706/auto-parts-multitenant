@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class ItemImage extends Model
+{
+    protected $fillable = ['item_id', 'path'];
+
+    public function item()
+    {
+        return $this->belongsTo(CustomPartRequestItem::class,'item_id');
+    }
+}

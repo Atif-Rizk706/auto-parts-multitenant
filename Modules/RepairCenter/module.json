@@ -1,0 +1,11 @@
+{
+    "name": "RepairCenter",
+    "alias": "repaircenter",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\RepairCenter\\Providers\\RepairCenterServiceProvider"
+    ],
+    "files": []
+}

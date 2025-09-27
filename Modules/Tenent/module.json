@@ -1,0 +1,11 @@
+{
+    "name": "Tenent",
+    "alias": "tenent",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Tenent\\Providers\\TenentServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,10 @@
+{
+    "TestModule": true,
+    "Car": true,
+    "User": true,
+    "Vendor": true,
+    "RepairCenter": true,
+    "Location": true,
+    "Tenents": true,
+    "Tenent": true
+}

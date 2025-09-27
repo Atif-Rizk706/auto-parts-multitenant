@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class ContactUs extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'email',
+        'phone',
+        'facebook',
+        'whatsapp',
+        'instagram',
+        'tiktok',
+        'youtube',
+        'ac_icon_whatsapps'
+    ];
+}

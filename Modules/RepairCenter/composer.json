@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/repaircenter",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\RepairCenter\\": "app/",
+            "Modules\\RepairCenter\\Database\\Factories\\": "database/factories/",
+            "Modules\\RepairCenter\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\RepairCenter\\Tests\\": "tests/"
+        }
+    }
+}
